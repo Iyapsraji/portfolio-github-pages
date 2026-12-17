@@ -1,496 +1,753 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Iyappan Chandrasekar — Operations &amp; Process Excellence Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#14283F;
-    --ink-soft:#28405C;
-    --paper:#F6F3EC;
-    --paper-deep:#EEE9DC;
-    --gold:#B8863B;
-    --gold-soft:#D8B876;
-    --slate:#5B6B7A;
-    --charcoal:#262420;
-    --line:#D9D2C2;
-    --white:#FFFDF8;
-    --good:#5C7A5C;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--charcoal);
-    font-family:'Inter',sans-serif;
-    font-size:16px;
-    line-height:1.6;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11px;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:var(--gold);
-    font-weight:500;
-  }
-  h1,h2,h3{
-    font-family:'Fraunces',serif;
-    font-weight:500;
-    color:var(--ink);
-    letter-spacing:-.01em;
-  }
-  a{color:inherit;}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iyappan Chandrasekar — Executive Operations &amp; Delivery Management Leader</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display (Editorial Serif), Plus Jakarta Sans (Clean Executive Sans), JetBrains Mono (Deck Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F8F7F4',
+            surface: '#FFFFFF',
+            hairline: '#E5E2DC',
+            ink: '#14181F',
+            muted: '#4B5563',
+            accent: '#1B365D',
+            'accent-bright': '#2563EB',
+            'accent-soft': '#EEF2F7',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F8F7F4;
+      color: #14181F;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  .slide{
-    position:relative;
-    max-width:980px;
-    margin:0 auto;
-    padding:64px 56px 48px;
-    border-left:1px solid var(--line);
-    border-right:1px solid var(--line);
-  }
-  .slide + .slide{border-top:1px solid var(--line);}
-  .slide-foot{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-top:40px;
-    padding-top:16px;
-    border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono',monospace;
-    font-size:10.5px;
-    letter-spacing:.08em;
-    color:var(--slate);
-    text-transform:uppercase;
-  }
+    /* Slide-deck container framing */
+    .deck-slide {
+      background-color: #FFFFFF;
+      border: 1px solid #E5E2DC;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(20, 24, 31, 0.03);
+      overflow: hidden;
+    }
 
-  nav{
-    position:sticky; top:0; z-index:10;
-    background:rgba(246,243,236,.92);
-    backdrop-filter:blur(6px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-inner{
-    max-width:980px; margin:0 auto;
-    padding:16px 56px;
-    display:flex; justify-content:space-between; align-items:center;
-  }
-  .nav-name{font-family:'Fraunces',serif; font-size:15px; color:var(--ink); font-weight:600;}
-  .nav-links{display:flex; gap:28px; font-size:12.5px; letter-spacing:.04em;}
-  .nav-links a{text-decoration:none; color:var(--slate);}
-  .nav-links a:hover{color:var(--gold);}
+    /* Subtle hover elevation for cards */
+    .deck-card {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .deck-card:hover {
+      transform: translateY(-2px);
+      border-color: #C9C4BA;
+      box-shadow: 0 10px 24px -8px rgba(27, 54, 93, 0.09);
+    }
 
-  .cover{
-    background:var(--ink);
-    color:var(--white);
-    border-color:var(--ink);
-  }
-  .cover .eyebrow{color:var(--gold-soft);}
-  .cover h1{
-    color:var(--white);
-    font-size:clamp(34px,4.8vw,50px);
-    line-height:1.08;
-    margin:18px 0 20px;
-    max-width:10.5em;
-  }
-  .cover p.role{
-    font-size:17px; color:#C9D3DD; max-width:38em; margin-bottom:32px;
-  }
-  .cover .meta{
-    display:flex; gap:28px; flex-wrap:wrap;
-    font-family:'IBM Plex Mono',monospace; font-size:12px; color:#9FB0C2;
-  }
-  .cover .slide-foot{border-top-color:rgba(255,255,255,.16); color:#7E90A3;}
-
-  .stats{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:1px;
-    background:var(--line);
-    border:1px solid var(--line);
-  }
-  .stat{
-    background:var(--white);
-    padding:26px 20px;
-    text-align:center;
-  }
-  .stat .num{font-family:'Fraunces',serif; font-size:30px; color:var(--gold); font-weight:600;}
-  .stat .label{font-size:12px; color:var(--slate); margin-top:6px;}
-
-  .slide h2{font-size:28px; margin:14px 0 6px;}
-  .slide .lede{color:var(--slate); max-width:44em; font-size:15px; margin-bottom:36px;}
-
-  /* ---- case study cards ---- */
-  .case{
-    display:grid;
-    grid-template-columns:1fr 1.1fr;
-    gap:36px;
-    padding:36px 0;
-    border-top:1px solid var(--line);
-    align-items:start;
-  }
-  .case:first-of-type{border-top:none;}
-  .case-visual{
-    background:var(--paper-deep);
-    border:1px solid var(--line);
-    aspect-ratio:4/3;
-    display:flex; align-items:center; justify-content:center;
-    position:relative;
-    overflow:hidden;
-    padding:22px;
-  }
-  .case-visual .tag{
-    position:absolute; top:10px; left:10px;
-    font-family:'IBM Plex Mono',monospace; font-size:9.5px;
-    letter-spacing:.08em; text-transform:uppercase;
-    color:var(--slate); background:var(--white);
-    padding:3px 7px; border:1px solid var(--line);
-  }
-  .case-num{font-family:'Fraunces',serif; font-size:15px; color:var(--gold); margin-bottom:6px;}
-  .case h3{font-size:20px; margin-bottom:6px;}
-  .case .client{font-size:13px; color:var(--slate); margin-bottom:14px;}
-  .case p{font-size:14.5px; color:var(--charcoal); margin-bottom:10px;}
-  .case .approach{font-size:13.5px; color:var(--slate); margin-bottom:6px;}
-  .case .tools{
-    display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;
-  }
-  .case .tools span{
-    font-family:'IBM Plex Mono',monospace; font-size:10.5px;
-    border:1px solid var(--line); padding:4px 8px; color:var(--ink-soft);
-  }
-
-  /* ---- SLA before/after mock dashboard ---- */
-  .mock-dash{width:100%; height:100%; display:flex; flex-direction:column; gap:14px; justify-content:center;}
-  .mock-row{display:flex; align-items:center; gap:10px;}
-  .mock-label{font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--slate); width:52px; flex-shrink:0;}
-  .mock-track{flex:1; height:14px; background:var(--white); border:1px solid var(--line); position:relative;}
-  .mock-fill{position:absolute; top:0; left:0; bottom:0; background:var(--slate); opacity:.55;}
-  .mock-fill.gold{background:var(--gold); opacity:1;}
-  .mock-val{font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--ink); width:36px; text-align:right; flex-shrink:0;}
-
-  .mock-ring{
-    width:132px; height:132px; border-radius:50%;
-    background:conic-gradient(var(--gold) calc(var(--pct,60) * 1%), var(--line) 0);
-    display:flex; align-items:center; justify-content:center; margin:0 auto;
-  }
-  .mock-ring-inner{
-    width:96px; height:96px; border-radius:50%; background:var(--paper-deep);
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-  }
-  .mock-ring-inner .num{font-family:'Fraunces',serif; font-size:22px; color:var(--ink); font-weight:600;}
-  .mock-ring-inner .lbl{font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--slate); text-transform:uppercase;}
-
-  .mock-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:6px; width:100%;}
-  .mock-cell{background:var(--white); border:1px solid var(--line); aspect-ratio:1; display:flex; align-items:center; justify-content:center;}
-  .mock-cell.on{background:var(--gold); opacity:.85;}
-
-  /* ---- approach slide ---- */
-  .approach-steps{
-    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
-    background:var(--line); border:1px solid var(--line); margin-top:8px;
-  }
-  .approach-step{background:var(--white); padding:24px 20px;}
-  .approach-step .eyebrow{margin-bottom:10px; display:block;}
-  .approach-step p{font-size:13.5px; color:var(--charcoal);}
-
-  /* ---- skills slide ---- */
-  .skill-grid{
-    display:grid; grid-template-columns:repeat(2,1fr); gap:0;
-    border-top:1px solid var(--line); border-left:1px solid var(--line);
-  }
-  .skill-group{
-    padding:22px 24px; border-right:1px solid var(--line); border-bottom:1px solid var(--line);
-  }
-  .skill-group .eyebrow{margin-bottom:10px; display:block;}
-  .skill-group ul{list-style:none;}
-  .skill-group li{
-    font-size:14px; padding:4px 0; color:var(--charcoal);
-    border-bottom:1px dotted var(--line);
-  }
-  .skill-group li:last-child{border-bottom:none;}
-
-  .contact{background:var(--ink); color:var(--white); border-color:var(--ink);}
-  .contact h2{color:var(--white);}
-  .contact .lede{color:#B9C4CF;}
-  .contact-row{
-    display:flex; gap:40px; flex-wrap:wrap; margin-top:24px;
-  }
-  .contact-item .eyebrow{color:var(--gold-soft); margin-bottom:6px; display:block;}
-  .contact-item a, .contact-item span{font-size:15px; color:var(--white); text-decoration:none;}
-  .contact-item a:hover{color:var(--gold-soft);}
-
-  @media (max-width:760px){
-    .slide{padding:44px 22px 32px;}
-    .nav-inner{padding:14px 22px;}
-    .stats{grid-template-columns:repeat(2,1fr);}
-    .case{grid-template-columns:1fr;}
-    .approach-steps{grid-template-columns:1fr 1fr;}
-    .skill-grid{grid-template-columns:1fr;}
-  }
-</style>
+    /* Active nav link underline */
+    .nav-link {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 1.5px;
+      background-color: #1B365D;
+      transition: width 0.2s ease;
+    }
+    .nav-link.active {
+      color: #1B365D;
+      font-weight: 600;
+    }
+    .nav-link.active::after {
+      width: 100%;
+    }
+  </style>
 </head>
-<body>
+<body class="bg-canvas text-ink selection:bg-accent selection:text-white">
 
-<nav>
-  <div class="nav-inner">
-    <div class="nav-name">Iyappan Chandrasekar</div>
-    <div class="nav-links">
-      <a href="#work">Case studies</a>
-      <a href="#approach">Approach</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-canvas/92 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#slide-00" class="font-serif text-lg sm:text-xl font-medium tracking-tight text-ink hover:text-accent transition-colors">
+        Iyappan Chandrasekar
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm text-muted" aria-label="Primary Navigation">
+        <a href="#slide-01" class="nav-link hover:text-ink py-1">Track Record</a>
+        <a href="#slide-02" class="nav-link hover:text-ink py-1">Case Studies</a>
+        <a href="#slide-03" class="nav-link hover:text-ink py-1">Method</a>
+        <a href="#slide-04" class="nav-link hover:text-ink py-1">Toolkit</a>
+        <a href="#slide-05" class="nav-link hover:text-ink py-1">Leadership</a>
+        <a href="#slide-06" class="nav-link hover:text-ink py-1">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-md border border-hairline bg-surface text-ink hover:bg-gray-50">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
     </div>
-  </div>
-</nav>
 
-<!-- COVER -->
-<section class="slide cover">
-  <span class="eyebrow">Portfolio — Deck 01</span>
-  <h1>Operations built like the SLAs it protects — measured, automated, on time.</h1>
-  <p class="role">Assistant Manager / Associate Manager with 20+ years leading service delivery, SLA governance, and Lean Six Sigma-led process transformation for global BPO/KPO/ITES and investment-banking clients — pairing hands-on Power Platform automation with hire-to-performance team leadership.</p>
-  <div class="meta">
-    <span>CHENNAI, INDIA</span>
-    <span>PMP · LEAN SIX SIGMA GREEN BELT</span>
-    <span>POWER PLATFORM AUTOMATION</span>
-  </div>
-  <div class="slide-foot">
-    <span>Strictly for review — Iyappan Chandrasekar</span>
-    <span>01</span>
-  </div>
-</section>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-hairline bg-surface px-4 py-3 space-y-1 text-sm">
+      <a href="#slide-01" class="mobile-nav-link block py-2 text-muted hover:text-accent border-b border-hairline/60">Track Record</a>
+      <a href="#slide-02" class="mobile-nav-link block py-2 text-muted hover:text-accent border-b border-hairline/60">Case Studies</a>
+      <a href="#slide-03" class="mobile-nav-link block py-2 text-muted hover:text-accent border-b border-hairline/60">Method</a>
+      <a href="#slide-04" class="mobile-nav-link block py-2 text-muted hover:text-accent border-b border-hairline/60">Toolkit</a>
+      <a href="#slide-05" class="mobile-nav-link block py-2 text-muted hover:text-accent border-b border-hairline/60">Leadership</a>
+      <a href="#slide-06" class="mobile-nav-link block py-2 text-muted hover:text-accent">Contact</a>
+    </div>
+  </header>
 
-<!-- STATS -->
-<section class="slide">
-  <span class="eyebrow">At a glance</span>
-  <h2>Track record</h2>
-  <p class="lede">Two decades split between hands-on operations execution and the process-transformation work that keeps global service accounts on SLA and on budget.</p>
-  <div class="stats">
-    <div class="stat"><div class="num">60%</div><div class="label">SLA turnaround improvement</div></div>
-    <div class="stat"><div class="num">25%</div><div class="label">Operational efficiency gain</div></div>
-    <div class="stat"><div class="num">50+</div><div class="label">FTE operation led</div></div>
-    <div class="stat"><div class="num">20+</div><div class="label">Years in operations</div></div>
-  </div>
-  <div class="slide-foot">
-    <span>Portfolio — Iyappan Chandrasekar</span>
-    <span>02</span>
-  </div>
-</section>
+  <!-- Main Deck Container -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8 sm:space-y-12">
 
-<!-- CASE STUDIES -->
-<section class="slide" id="work">
-  <span class="eyebrow">Selected work</span>
-  <h2>Case studies</h2>
-  <p class="lede">Representative operations transformation projects from client-facing service delivery work. Metrics reflect confirmed account outcomes; visuals are illustrative dashboard mock-ups, not client-confidential screenshots.</p>
+    <!-- DECK 01 — EXECUTIVE HERO -->
+    <section id="slide-00" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8 sm:mb-10">
+          <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium bg-accent-soft px-3 py-1 rounded-full border border-accent/15">
+            Portfolio — Deck 01 | Executive Edition
+          </span>
+          <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
+            Senior Management Profile
+          </span>
+        </div>
 
-  <!-- Case 01 -->
-  <div class="case">
-    <div class="case-visual">
-      <span class="tag">SLA before / after</span>
-      <div class="mock-dash">
-        <div class="mock-row"><span class="mock-label">BEFORE</span><div class="mock-track"><div class="mock-fill" style="width:60%;"></div></div><span class="mock-val">61%</span></div>
-        <div class="mock-row"><span class="mock-label">AFTER</span><div class="mock-track"><div class="mock-fill gold" style="width:98%;"></div></div><span class="mock-val">98%</span></div>
-        <div class="mock-row"><span class="mock-label">RESPONSE</span><div class="mock-track"><div class="mock-fill gold" style="width:35%;"></div></div><span class="mock-val">-65%</span></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Left: Headline & Executive Positioning -->
+          <div class="lg:col-span-8">
+            <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.13] tracking-tight text-ink">
+              Global operations engineered for resilience — governed by data, scaled by AI.
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg leading-relaxed text-muted">
+              Operations &amp; Delivery Management Leader with 20+ years directing multi-regional global operations, full reporting lines, Business-As-Usual (BAU) stability, and enterprise client commitments. Orchestrating people, process, and technology—including Generative AI, Agentic AI, AI Agents, Microsoft Copilot, ML, and Data Science—to govern Right-First-Time (FTR%) quality, On-Time Delivery (OTD), SLA achievement, revenue generation, and unit cost optimization.
+            </p>
+
+            <!-- Meta Chips -->
+            <div class="mt-7 pt-6 border-t border-hairline flex flex-wrap items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.09em]">
+              <span class="px-2.5 py-1 rounded bg-canvas border border-hairline text-ink font-medium">Chennai, India</span>
+              <span class="px-2.5 py-1 rounded bg-canvas border border-hairline text-muted">Global Operations &amp; BAU Governance</span>
+              <span class="px-2.5 py-1 rounded bg-canvas border border-hairline text-muted">Gen AI &amp; Agentic Automation</span>
+              <span class="px-2.5 py-1 rounded bg-canvas border border-hairline text-muted">ROI-Led Transformation</span>
+            </div>
+
+            <!-- Subtle Executive CTAs -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#slide-02" class="inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-accent text-white text-sm font-medium hover:bg-accent/90 transition-colors shadow-sm">
+                View Case Studies
+              </a>
+              <a href="#slide-06" class="inline-flex items-center justify-center px-5 py-2.5 rounded-md border border-hairline bg-surface text-ink text-sm font-medium hover:border-accent hover:text-accent transition-colors">
+                Executive Contact
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Executive Portrait Frame (transparent suit, hand-folded posture) -->
+          <div class="lg:col-span-4 flex flex-col items-center">
+            <div class="w-full max-w-[290px] sm:max-w-[310px] rounded-xl border border-hairline bg-gradient-to-b from-[#F4F2ED] to-[#EAE6DD] p-2.5 shadow-sm">
+              <div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface border border-hairline/80">
+                <img
+                  src="profile-headshot.png"
+                  alt="Iyappan Chandrasekar — Executive Portrait in suit with hand-folded posture"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden');"
+                />
+                <!-- Clean SVG fallback if profile-headshot.png is not yet uploaded alongside index.html -->
+                <div id="portrait-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#F7F6F2] to-[#EBE7DF]">
+                  <svg class="w-20 h-20 text-accent/40 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                  </svg>
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-accent font-medium">Executive Portrait Slot</p>
+                  <p class="mt-1 text-xs text-muted leading-snug">Place <code class="font-mono text-[10px] bg-white px-1 py-0.5 rounded border border-hairline">profile-headshot.png</code> in this folder to display your transparent suit, hand-folded portrait.</p>
+                </div>
+              </div>
+              <!-- Credentials Badge underneath portrait -->
+              <div class="mt-3 px-2 py-1.5 text-center">
+                <p class="font-serif text-sm font-medium text-ink">Iyappan Chandrasekar</p>
+                <p class="mt-0.5 font-mono text-[10px] leading-relaxed text-accent tracking-tight">
+                  PMP® · Lean Six Sigma — IIM Rohtak<br />
+                  Microsoft Certified: Power BI &amp; Power Platform
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div>
-      <div class="case-num">Case 01</div>
-      <h3>Client-facing service desk automation</h3>
-      <div class="client">Williams Lea — Global investment banking client</div>
-      <p>Built and led a client-facing service desk from the ground up for a global IB account, engineering Power Automate workflows to handle case routing and SLA escalations automatically instead of manual triage.</p>
-      <p class="approach"><strong>Result:</strong> SLA compliance lifted to 98%, with case response time cut by 65%.</p>
-      <div class="tools">
-        <span>Power Automate</span><span>Power Apps</span><span>SLA Governance</span><span>Case Routing</span>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">00</span>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Case 02 -->
-  <div class="case">
-    <div class="case-visual">
-      <span class="tag">Turnaround reduction</span>
-      <div class="mock-ring" style="--pct:60;">
-        <div class="mock-ring-inner"><span class="num">-60%</span><span class="lbl">Turnaround time</span></div>
+    <!-- 01 — AT A GLANCE (TRACK RECORD) -->
+    <section id="slide-01" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">01 — At a glance</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Track record</h2>
+          <p class="mt-4 text-sm sm:text-base leading-relaxed text-muted">
+            Two decades uniting global operations execution, executive MIS governance, and AI- plus Power Platform-driven transformation that protects SLAs, unit cost, and enterprise client trust.
+          </p>
+        </div>
+
+        <!-- 4 Executive KPI Cards -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40">
+            <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-emerald-700 font-medium mb-2">SLA &amp; Turnaround</div>
+            <div class="font-serif text-4xl sm:text-[2.75rem] text-ink tracking-tight leading-none">60%</div>
+            <p class="mt-3 text-sm text-muted leading-snug">SLA compliance &amp; turnaround improvement <span class="block text-xs text-muted/80 mt-0.5">(Williams Lea)</span></p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40">
+            <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-emerald-700 font-medium mb-2">Efficiency Gain</div>
+            <div class="font-serif text-4xl sm:text-[2.75rem] text-ink tracking-tight leading-none">25%</div>
+            <p class="mt-3 text-sm text-muted leading-snug">Operational efficiency &amp; throughput/FTE gain <span class="block text-xs text-muted/80 mt-0.5">(AGS Health)</span></p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40">
+            <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-accent font-medium mb-2">Span of Control</div>
+            <div class="font-serif text-3xl sm:text-[2.2rem] text-ink tracking-tight leading-tight">100+ / 50+ FTE</div>
+            <p class="mt-3 text-sm text-muted leading-snug">Multi-regional &amp; 24/7 global operations led</p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40">
+            <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-amber-700 font-medium mb-2">Executive Tenure</div>
+            <div class="font-serif text-4xl sm:text-[2.75rem] text-ink tracking-tight leading-none">20+ Yrs</div>
+            <p class="mt-3 text-sm text-muted leading-snug">Executive delivery, governance &amp; transformation</p>
+          </div>
+        </div>
       </div>
-    </div>
-    <div>
-      <div class="case-num">Case 02</div>
-      <h3>Workflow automation &amp; the Enterprise Automation Program award</h3>
-      <div class="client">Williams Lea — Q3 2022</div>
-      <p>Spearheaded a workflow automation initiative using Advanced Excel Macros, Power Apps, Power Automate, and Power Query, re-engineering core data validation processes end to end.</p>
-      <p class="approach"><strong>Result:</strong> Cut review turnaround time by 60% and delivered measurable account performance and CSAT gains — recognized with the "Enterprise Automation Program" award.</p>
-      <div class="tools">
-        <span>Excel Macros</span><span>Power Query</span><span>Power Automate</span><span>Data Validation</span>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">01</span>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Case 03 -->
-  <div class="case">
-    <div class="case-visual">
-      <span class="tag">SLA compliance</span>
-      <div class="mock-ring" style="--pct:60;">
-        <div class="mock-ring-inner"><span class="num">+60%</span><span class="lbl">SLA compliance</span></div>
+    <!-- 02 — SELECTED WORK (EXECUTIVE CASE STUDIES) -->
+    <section id="slide-02" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">02 — Selected work</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Executive case studies</h2>
+          <p class="mt-4 text-sm sm:text-base leading-relaxed text-muted">
+            Representative transformation and governance programs across enterprise accounts. Metrics reflect confirmed delivery outcomes; visuals are illustrative dashboard mock-ups, not client-confidential screenshots.
+          </p>
+        </div>
+
+        <div class="mt-10 space-y-6">
+
+          <!-- Case 01 -->
+          <article class="deck-card rounded-xl border border-hairline bg-surface p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-3">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.08em]">
+                <span class="text-accent font-semibold">Case 01</span>
+                <span class="text-hairline">•</span>
+                <span class="text-muted">AGS Health India Pvt Ltd</span>
+              </div>
+              <h3 class="font-serif text-2xl text-ink leading-snug">
+                AI-Assisted Executive MIS &amp; WBR/MBR/QBR Operating Rhythms
+              </h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Engineered automated Power BI dashboards, Power Query data models, and AI-assisted reports using Generative AI (ChatGPT, Gemini, Claude, Microsoft Copilot) to govern backlog age, schedule adherence, and RPH trends across cross-functional reporting lines.
+              </p>
+              <p class="text-sm font-medium text-ink">
+                <span class="text-emerald-700 font-mono text-xs uppercase mr-1.5">Result:</span>
+                +25% throughput per FTE &amp; eliminated manual reporting bottlenecks.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Power BI &amp; Power Query</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">ChatGPT · Gemini · Claude</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Microsoft Copilot</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">WBR / MBR / QBR</span>
+              </div>
+            </div>
+
+            <!-- Visual Mock-up: Throughput (+25%) -->
+            <div class="lg:col-span-4 rounded-lg border border-hairline bg-canvas/70 p-4">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-muted mb-3">
+                <span>Throughput / FTE</span>
+                <span class="text-emerald-700 font-semibold">+25%</span>
+              </div>
+              <div class="space-y-3">
+                <div>
+                  <div class="flex justify-between text-[11px] text-muted mb-1">
+                    <span>Manual Reporting</span>
+                    <span class="font-mono">100 idx</span>
+                  </div>
+                  <div class="h-2.5 w-full rounded bg-gray-200 overflow-hidden">
+                    <div class="h-full bg-slate-400 rounded" style="width: 68%;"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-[11px] text-ink font-medium mb-1">
+                    <span>AI-Assisted MIS</span>
+                    <span class="font-mono text-emerald-700">125 idx</span>
+                  </div>
+                  <div class="h-2.5 w-full rounded bg-gray-200 overflow-hidden">
+                    <div class="h-full bg-accent rounded" style="width: 86%;"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-[10px] font-mono text-muted">
+                <span>Backlog &amp; RPH Live</span>
+                <span>Illustrative Mock-up</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 02 -->
+          <article class="deck-card rounded-xl border border-hairline bg-surface p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-3">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.08em]">
+                <span class="text-accent font-semibold">Case 02</span>
+                <span class="text-hairline">•</span>
+                <span class="text-muted">Williams Lea India — Q3 2022 Award</span>
+              </div>
+              <h3 class="font-serif text-2xl text-ink leading-snug">
+                Enterprise Automation, Agentic AI &amp; SLA Turnaround
+              </h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Spearheaded continuous improvement deploying Power Automate, Power Apps, AI Agents, and Copilot-enabled workflows alongside Advanced Excel Macros/Power Query. Prioritized free/no-cost automation tools first and presented ROI business cases for paid investments.
+              </p>
+              <p class="text-sm font-medium text-ink">
+                <span class="text-emerald-700 font-mono text-xs uppercase mr-1.5">Result:</span>
+                60% turnaround reduction &amp; 60% SLA compliance lift.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Power Automate &amp; Apps</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Agentic AI / AI Agents</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Excel VBA &amp; Power Query</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">ROI Business Cases</span>
+              </div>
+            </div>
+
+            <!-- Visual Mock-up: Turnaround & SLA Lift (+60%) -->
+            <div class="lg:col-span-4 rounded-lg border border-hairline bg-canvas/70 p-4">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-muted mb-3">
+                <span>SLA &amp; TAT Impact</span>
+                <span class="text-emerald-700 font-semibold">+60% Lift</span>
+              </div>
+              <div class="h-24 flex items-end justify-around gap-4 px-2 pt-2">
+                <div class="flex flex-col items-center gap-1.5 w-16">
+                  <span class="font-mono text-[10px] text-muted">Before</span>
+                  <div class="w-full bg-slate-300 rounded-t" style="height: 36px;"></div>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 w-16">
+                  <span class="font-mono text-[10px] text-accent font-semibold">After</span>
+                  <div class="w-full bg-accent rounded-t" style="height: 68px;"></div>
+                </div>
+              </div>
+              <div class="mt-3 pt-3 border-t border-hairline flex items-center justify-between text-[10px] font-mono text-muted">
+                <span>TAT Cut: -60%</span>
+                <span>Illustrative Mock-up</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 03 -->
+          <article class="deck-card rounded-xl border border-hairline bg-surface p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-3">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.08em]">
+                <span class="text-accent font-semibold">Case 03</span>
+                <span class="text-hairline">•</span>
+                <span class="text-muted">Williams Lea India</span>
+              </div>
+              <h3 class="font-serif text-2xl text-ink leading-snug">
+                Global 24/7 SLA Governance &amp; Escalation Redesign
+              </h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Directed large-scale 24/7 production and data operations, replacing ad hoc escalations with structured ownership, weekly client governance reviews, and BCP/risk compliance frameworks across cross-shift supervisors and operational analysts.
+              </p>
+              <p class="text-sm font-medium text-ink">
+                <span class="text-emerald-700 font-mono text-xs uppercase mr-1.5">Result:</span>
+                100% uptime, elevated NPS, and protected account revenue.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">24/7 Global Ops</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Escalation Redesign</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">BCP &amp; Risk Compliance</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">NPS Governance</span>
+              </div>
+            </div>
+
+            <!-- Visual Mock-up: Uptime & Escalation Trend -->
+            <div class="lg:col-span-4 rounded-lg border border-hairline bg-canvas/70 p-4">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-muted mb-2">
+                <span>Uptime &amp; Stability</span>
+                <span class="text-accent font-semibold">100%</span>
+              </div>
+              <svg viewBox="0 0 220 72" class="w-full h-20" aria-hidden="true">
+                <line x1="0" y1="60" x2="220" y2="60" stroke="#E5E2DC" stroke-width="1" />
+                <line x1="0" y1="24" x2="220" y2="24" stroke="#E5E2DC" stroke-dasharray="3 3" stroke-width="1" />
+                <polyline fill="none" stroke="#1B365D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                  points="6,48 42,40 78,34 114,26 150,24 186,24 214,24" />
+                <circle cx="214" cy="24" r="3.5" fill="#1B365D" />
+              </svg>
+              <div class="mt-2 pt-3 border-t border-hairline flex items-center justify-between text-[10px] font-mono text-muted">
+                <span>Zero Disruptions</span>
+                <span>Illustrative Mock-up</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 04 -->
+          <article class="deck-card rounded-xl border border-hairline bg-surface p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-3">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.08em]">
+                <span class="text-accent font-semibold">Case 04</span>
+                <span class="text-hairline">•</span>
+                <span class="text-muted">Cross-Account Governance</span>
+              </div>
+              <h3 class="font-serif text-2xl text-ink leading-snug">
+                Frugal Innovation &amp; ROI-Backed Digital Transformation
+              </h3>
+              <p class="text-sm leading-relaxed text-muted">
+                Standard operating philosophy of leveraging zero-cost and open tools first for unit cost cutting—reserving paid software requests strictly for initiatives backed by quantified Return on Investment (ROI) presentations to senior management for approval.
+              </p>
+              <p class="text-sm font-medium text-ink">
+                <span class="text-emerald-700 font-mono text-xs uppercase mr-1.5">Impact:</span>
+                Disciplined automation spend, faster time-to-value, and audit-ready executive investment cases.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">No-Cost Automation First</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Unit Cost Cutting</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">ROI Modeling</span>
+                <span class="px-2.5 py-1 rounded text-[11px] font-mono bg-canvas border border-hairline text-muted">Executive Sign-Off</span>
+              </div>
+            </div>
+
+            <!-- Visual Mock-up: Investment Decision Gate -->
+            <div class="lg:col-span-4 rounded-lg border border-hairline bg-canvas/70 p-4">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-muted mb-3">
+                <span>Tooling Strategy</span>
+                <span class="text-amber-700 font-semibold">ROI Gate</span>
+              </div>
+              <div class="space-y-2 text-[11px]">
+                <div class="flex items-center justify-between rounded border border-hairline bg-surface px-3 py-2">
+                  <span class="text-ink font-medium">1. Free / No-Cost Tools</span>
+                  <span class="font-mono text-emerald-700 text-[10px]">Default</span>
+                </div>
+                <div class="flex items-center justify-between rounded border border-hairline bg-surface px-3 py-2">
+                  <span class="text-ink font-medium">2. Quantified ROI Case</span>
+                  <span class="font-mono text-accent text-[10px]">If Paid</span>
+                </div>
+                <div class="flex items-center justify-between rounded border border-hairline bg-surface px-3 py-2">
+                  <span class="text-ink font-medium">3. Leadership Approval</span>
+                  <span class="font-mono text-amber-700 text-[10px]">Governed</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
-    </div>
-    <div>
-      <div class="case-num">Case 03</div>
-      <h3>SLA governance redesign</h3>
-      <div class="client">Williams Lea — Global investment banking client</div>
-      <p>Redesigned escalation workflows and structured service governance end to end, replacing ad hoc escalation handling with a defined ownership and response framework.</p>
-      <p class="approach"><strong>Result:</strong> SLA compliance improved 60%, directly protecting account revenue and reducing penalty exposure.</p>
-      <div class="tools">
-        <span>Escalation Design</span><span>SLA/KPI Governance</span><span>Stakeholder Management</span>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">02</span>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Case 04 -->
-  <div class="case">
-    <div class="case-visual">
-      <span class="tag">Process re-engineering</span>
-      <div class="mock-grid">
-        <div class="mock-cell on"></div><div class="mock-cell on"></div><div class="mock-cell on"></div><div class="mock-cell"></div>
-        <div class="mock-cell on"></div><div class="mock-cell"></div><div class="mock-cell on"></div><div class="mock-cell"></div>
-        <div class="mock-cell"></div><div class="mock-cell on"></div><div class="mock-cell"></div><div class="mock-cell"></div>
+    <!-- 03 — EXECUTIVE METHOD (OPERATING FRAMEWORK) -->
+    <section id="slide-03" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">03 — Executive method</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Operating framework</h2>
+          <p class="mt-4 text-sm sm:text-base leading-relaxed text-muted">
+            A disciplined four-step senior governance loop applied across every portfolio—pairing Lean Six Sigma rigor with frugal, AI-first automation.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40 flex flex-col">
+            <span class="font-mono text-xs font-semibold text-accent">01</span>
+            <h3 class="mt-2 font-serif text-xl text-ink">Diagnose</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              Historical SLA, FTR%, QE%, backlog age &amp; root-cause analysis to isolate structural bottlenecks before they trigger client escalations.
+            </p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40 flex flex-col">
+            <span class="font-mono text-xs font-semibold text-accent">02</span>
+            <h3 class="mt-2 font-serif text-xl text-ink">Redesign</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              Standard work, control plans, Quality Walk &amp; Lean Six Sigma discipline to simplify workflows and lock in Right-First-Time execution.
+            </p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40 flex flex-col">
+            <span class="font-mono text-xs font-semibold text-accent">03</span>
+            <h3 class="mt-2 font-serif text-xl text-ink">Automate</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              AI Agents, Microsoft Copilot, Power Platform &amp; free/no-cost tools first—reserving paid investments for data-backed ROI business cases.
+            </p>
+          </div>
+
+          <div class="deck-card p-6 rounded-lg border border-hairline bg-canvas/40 flex flex-col">
+            <span class="font-mono text-xs font-semibold text-accent">04</span>
+            <h3 class="mt-2 font-serif text-xl text-ink">Govern</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              Live WBR/MBR/QBR scorecards, ROI tracking, succession pipelines &amp; psychological safety to sustain high-performance delivery.
+            </p>
+          </div>
+        </div>
       </div>
-    </div>
-    <div>
-      <div class="case-num">Case 04</div>
-      <h3>Operational efficiency re-engineering</h3>
-      <div class="client">AGS Health India Pvt Ltd</div>
-      <p>Re-engineered service delivery workflows and led quality/compliance audits against organizational and client governance standards, while directing capacity planning and performance reviews for direct reports.</p>
-      <p class="approach"><strong>Result:</strong> Operational efficiency improved by 25% across service delivery teams.</p>
-      <div class="tools">
-        <span>Process Re-engineering</span><span>Quality Audits</span><span>Capacity Planning</span>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">03</span>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="slide-foot">
-    <span>Portfolio — Iyappan Chandrasekar</span>
-    <span>03</span>
-  </div>
-</section>
+    <!-- 04 — EXECUTIVE TOOLKIT (CORE COMPETENCIES & CERTIFICATIONS) -->
+    <section id="slide-04" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">04 — Executive toolkit</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Core competencies &amp; certifications</h2>
+        </div>
 
-<!-- APPROACH -->
-<section class="slide" id="approach">
-  <span class="eyebrow">Method</span>
-  <h2>How I approach an operation</h2>
-  <p class="lede">A consistent four-part loop applied across every account, from a 6-person call-center floor to a 50+ FTE managed service.</p>
-  <div class="approach-steps">
-    <div class="approach-step">
-      <span class="eyebrow">Diagnose</span>
-      <p>Analyze historical SLA and quality data to surface trends and root causes before they become client escalations.</p>
-    </div>
-    <div class="approach-step">
-      <span class="eyebrow">Redesign</span>
-      <p>Rebuild the workflow, escalation path, or SOP — running RCA and "Quality Walk" reviews to remove manual, repetitive work.</p>
-    </div>
-    <div class="approach-step">
-      <span class="eyebrow">Automate</span>
-      <p>Convert the redesigned process into Power Automate, Power Apps, or Excel Macro workflows so the fix holds without manual policing.</p>
-    </div>
-    <div class="approach-step">
-      <span class="eyebrow">Govern</span>
-      <p>Track the result on live KPI dashboards and PMO-level frameworks, with weekly team feedback to keep performance on track.</p>
-    </div>
-  </div>
-  <div class="slide-foot">
-    <span>Portfolio — Iyappan Chandrasekar</span>
-    <span>04</span>
-  </div>
-</section>
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="deck-card p-6 sm:p-7 rounded-lg border border-hairline bg-surface">
+            <h3 class="font-serif text-xl text-ink pb-3 border-b border-hairline">Delivery, BAU &amp; Risk Governance</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              BAU Stability, Incident Recovery, OTD, SLA Adherence, Capacity &amp; Roster Planning, BCP, Audit &amp; Data Security.
+            </p>
+          </div>
 
-<!-- SKILLS -->
-<section class="slide" id="skills">
-  <span class="eyebrow">Toolkit</span>
-  <h2>Skills &amp; certifications</h2>
-  <div class="skill-grid">
-    <div class="skill-group">
-      <span class="eyebrow">Operations &amp; governance</span>
-      <ul>
-        <li>SLA / KPI Management</li>
-        <li>Workforce &amp; Capacity Planning</li>
-        <li>Lean Six Sigma (DMAIC, FMEA, SIPOC, VSM, Kaizen)</li>
-        <li>SOP Design &amp; Governance</li>
-        <li>Quality &amp; Compliance Audits (ISO)</li>
-        <li>PMO Framework Development</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Automation &amp; analytics</span>
-      <ul>
-        <li>Power Automate &amp; Power Apps</li>
-        <li>Power Query &amp; Advanced Excel Macros</li>
-        <li>Power BI (report building, DAX)</li>
-        <li>D365 CE plugins (C#/.NET), PCF</li>
-        <li>SQL, Windows PowerShell</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Leadership</span>
-      <ul>
-        <li>Team Leadership (50+ FTE)</li>
-        <li>Hiring, Training &amp; Performance Management</li>
-        <li>Vendor &amp; Stakeholder Management</li>
-        <li>Change Management</li>
-      </ul>
-    </div>
-    <div class="skill-group">
-      <span class="eyebrow">Certifications</span>
-      <ul>
-        <li>PMP</li>
-        <li>Lean Six Sigma Green Belt — IIM Rohtak</li>
-        <li>Microsoft Power Platform</li>
-        <li>Microsoft Power BI</li>
-        <li>Google Data Analytics</li>
-        <li>IBM Data Analysis with Python</li>
-      </ul>
-    </div>
-  </div>
-  <div class="slide-foot">
-    <span>Portfolio — Iyappan Chandrasekar</span>
-    <span>05</span>
-  </div>
-</section>
+          <div class="deck-card p-6 sm:p-7 rounded-lg border border-hairline bg-surface">
+            <h3 class="font-serif text-xl text-ink pb-3 border-b border-hairline">AI, Automation &amp; Analytics</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              AI Agents, Agentic AI, Generative AI, ChatGPT, Gemini, Claude, Microsoft Copilot, ML &amp; Data Science Exposure, Power BI, Power Automate, Power Apps, Power Query, Advanced Excel/VBA, Free/No-Cost Automation &amp; ROI Analysis.
+            </p>
+          </div>
 
-<!-- CONTACT -->
-<section class="slide contact" id="contact">
-  <span class="eyebrow">Get in touch</span>
-  <h2>Let's talk operations.</h2>
-  <p class="lede">Open to Assistant Manager / Associate Manager roles in operations, service delivery, and process excellence — including relocation to Hyderabad.</p>
-  <div class="contact-row">
-    <div class="contact-item">
-      <span class="eyebrow">Email</span>
-      <a href="mailto:iyapsraji2023@gmail.com">iyapsraji2023@gmail.com</a>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Phone</span>
-      <span>+91 7871029933</span>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Location</span>
-      <span>Chennai, India</span>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">LinkedIn</span>
-      <a href="https://linkedin.com/in/iyapsraji/" target="_blank" rel="noopener">linkedin.com/in/iyapsraji</a>
-    </div>
-    <div class="contact-item">
-      <span class="eyebrow">Résumé</span>
-      <a href="https://iyapsraji.github.io/resume-github-pages/" target="_blank" rel="noopener">iyapsraji.github.io/resume-github-pages</a>
-    </div>
-  </div>
-  <div class="slide-foot">
-    <span>Portfolio — Iyappan Chandrasekar</span>
-    <span>06</span>
-  </div>
-</section>
+          <div class="deck-card p-6 sm:p-7 rounded-lg border border-hairline bg-surface">
+            <h3 class="font-serif text-xl text-ink pb-3 border-b border-hairline">Quality &amp; Operational Excellence</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              Right-First-Time FTR%, QE% Reduction, Control Plans/Charts, RCA, Lean Six Sigma — DMAIC, FMEA, VSM, Kaizen, WBR/MBR/QBR Rhythms.
+            </p>
+          </div>
 
+          <div class="deck-card p-6 sm:p-7 rounded-lg border border-hairline bg-accent-soft/55">
+            <h3 class="font-serif text-xl text-ink pb-3 border-b border-hairline">Executive Leadership &amp; Credentials</h3>
+            <p class="mt-3 text-sm leading-relaxed text-muted">
+              Multi-tier coaching, Succession Pipelines, DE&amp;I &amp; Psychological Safety; PMP®, Lean Six Sigma — IIM Rohtak, Microsoft Certified Power BI &amp; Power Platform, Google Data Analytics, IBM Python.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">04</span>
+      </div>
+    </section>
+
+    <!-- 05 — CAREER TRAJECTORY (EXECUTIVE TIMELINE) -->
+    <section id="slide-05" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">05 — Career trajectory</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Executive timeline</h2>
+        </div>
+
+        <ol class="mt-10 relative border-l border-hairline ml-2 sm:ml-3 space-y-6">
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-accent ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Assistant Manager - Operations, Workflow &amp; Reporting</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Dec 2024 – Jun 2025</span>
+            </div>
+            <p class="text-sm text-accent font-medium">AGS Health India Pvt Ltd</p>
+          </li>
+
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Service Delivery Lead - Operations, Process Improvement &amp; Reporting</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Dec 2021 – Nov 2024</span>
+            </div>
+            <p class="text-sm text-accent font-medium">Williams Lea India</p>
+          </li>
+
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Team Leader - Workflow, Reporting &amp; Analytics</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Jan 2019 – Nov 2021</span>
+            </div>
+            <p class="text-sm text-accent font-medium">Cosmic Global Pvt. Ltd.</p>
+          </li>
+
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Team Leader - Customer Operations &amp; Reporting</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Jan 2018 – Jan 2019</span>
+            </div>
+            <p class="text-sm text-accent font-medium">Arcis E-Services Pvt. Ltd.</p>
+          </li>
+
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Team Leader - Operations &amp; Client Coordination</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Jan 2017 – Jan 2018</span>
+            </div>
+            <p class="text-sm text-accent font-medium">Adithya Machines &amp; Equipment</p>
+          </li>
+
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+              <h3 class="font-serif text-lg sm:text-xl text-ink">Project Coordinator - Workflow &amp; Production Operations</h3>
+              <span class="font-mono text-xs text-muted shrink-0">Mar 2005 – Jan 2017</span>
+            </div>
+            <p class="text-sm text-accent font-medium">RR Donnelley Outsourcing</p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">05</span>
+      </div>
+    </section>
+
+    <!-- 06 — GET IN TOUCH (CONTACT) -->
+    <section id="slide-06" class="deck-slide scroll-mt-24">
+      <div class="p-6 sm:p-10 lg:p-14">
+        <div class="max-w-3xl">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent font-medium">06 — Get in touch</p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl tracking-tight text-ink">Let's talk operations.</h2>
+          <p class="mt-4 text-sm sm:text-base leading-relaxed text-muted">
+            Open to Senior Operations, Service Delivery, Data Governance &amp; Process Excellence leadership roles.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <a href="mailto:iyapsraji2023@gmail.com" class="deck-card p-5 rounded-lg border border-hairline bg-canvas/40 block group">
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Email</span>
+            <p class="mt-2 text-sm font-medium text-ink group-hover:text-accent break-all transition-colors">
+              iyapsraji2023@gmail.com
+            </p>
+          </a>
+
+          <a href="tel:+917871029933" class="deck-card p-5 rounded-lg border border-hairline bg-canvas/40 block group">
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Phone</span>
+            <p class="mt-2 text-sm font-medium text-ink group-hover:text-accent transition-colors">
+              +91 7871029933
+            </p>
+          </a>
+
+          <div class="deck-card p-5 rounded-lg border border-hairline bg-canvas/40">
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Location</span>
+            <p class="mt-2 text-sm font-medium text-ink">
+              Chennai, India
+            </p>
+          </div>
+
+          <a href="https://linkedin.com/in/iyapsraji" target="_blank" rel="noopener noreferrer" class="deck-card p-5 rounded-lg border border-hairline bg-canvas/40 block group">
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">LinkedIn</span>
+            <p class="mt-2 text-sm font-medium text-ink group-hover:text-accent break-all transition-colors">
+              linkedin.com/in/iyapsraji
+            </p>
+          </a>
+
+          <a href="https://iyapsraji.github.io/resume-github-pages" target="_blank" rel="noopener noreferrer" class="deck-card p-5 rounded-lg border border-hairline bg-canvas/40 block group">
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">Resume</span>
+            <p class="mt-2 text-sm font-medium text-ink group-hover:text-accent break-all transition-colors">
+              iyapsraji.github.io/resume-github-pages
+            </p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Slide Footer -->
+      <div class="px-6 sm:px-10 lg:px-14 py-3.5 bg-canvas/70 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted">
+        <span>Portfolio — Deck 01 | Executive Edition</span>
+        <span class="text-ink font-medium">06</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal JavaScript for Mobile Menu & Active Nav Scroll-Spy -->
+  <script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('section[id]');
+
+      // Toggle mobile navigation drawer
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      // Active navigation link highlighting on scroll
+      const observerOptions = {
+        root: null,
+        rootMargin: '-28% 0px -60% 0px',
+        threshold: 0,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach((link) => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+          }
+        });
+      }, observerOptions);
+
+      sections.forEach((section) => observer.observe(section));
+    })();
+  </script>
 </body>
 </html>
